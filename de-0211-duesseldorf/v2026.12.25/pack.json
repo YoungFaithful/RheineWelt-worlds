@@ -1,0 +1,66 @@
+{
+ "packFormat": 1,
+ "id": "de-0211-duesseldorf",
+ "region": "Düsseldorf",
+ "version": "2026.12.25",
+ "worldFormat": 3,
+ "origin": {
+  "epsg": 25832,
+  "e": 351000.0,
+  "n": 5669000.0
+ },
+ "licence": "ODbL-1.0",
+ "attribution": [
+  "© OpenStreetMap contributors, ODbL 1.0",
+  "Geobasis NRW, dl-de/zero-2-0"
+ ],
+ "builtFrom": {
+  "centre": "centre-cured",
+  "overview": "overview",
+  "sounds": "world-2",
+  "code": "27a0caee"
+ },
+ "sets": {
+  "start": [
+   "centre",
+   "overview",
+   "sounds"
+  ]
+ },
+ "parts": [
+  {
+   "id": "centre",
+   "file": "centre.tar.gz",
+   "url": "https://github.com/YoungFaithful/RheineWelt-worlds/releases/download/de-0211-duesseldorf%2Fv2026.12.25/centre.tar.gz",
+   "bytes": 30889699,
+   "unpackedBytes": 74611633,
+   "files": 116,
+   "sha256": "3cd9dc396aed0d19d3e8be37977db92d4f594d32fb8b074df2c0c83687c63053",
+   "root": "world",
+   "contains": "the first four tiles"
+  },
+  {
+   "id": "overview",
+   "file": "overview.tar.gz",
+   "url": "https://github.com/YoungFaithful/RheineWelt-worlds/releases/download/de-0211-duesseldorf%2Fv2026.12.25/overview.tar.gz",
+   "bytes": 13512317,
+   "unpackedBytes": 14727811,
+   "files": 364,
+   "sha256": "bd085be2b348375ee3313ad8ef94dee66ff7a3510d2528e267cf3cdaaddaefd4",
+   "root": "overview",
+   "contains": "the far view"
+  },
+  {
+   "id": "sounds",
+   "file": "sounds.tar.gz",
+   "url": "https://github.com/YoungFaithful/RheineWelt-worlds/releases/download/de-0211-duesseldorf%2Fv2026.12.25/sounds.tar.gz",
+   "bytes": 40715742,
+   "unpackedBytes": 41739415,
+   "files": 697,
+   "sha256": "889728d2ed4049e2abb56e3d5a38f30fa52dabd7ad6749cd168fad04081f386e",
+   "root": "audio",
+   "contains": "sound pack",
+   "licence": "per file: CC0, CC BY 3.0/4.0, own work; see licences.json"
+  }
+ ]
+}
